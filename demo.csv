@@ -1,0 +1,5 @@
+Invoice,Entry,Posted,CCY,Value (minor),Comment
+0007,01,04/05/2026,CNY,1900,
+0007,02,04/05/2026,CNY,-500,"fictional sample
+crosses a line"
+0008,01,29/02/2024,USD,1900,

@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "review_ref": "demo-map-v1",
+  "date_format": "dmy_slash",
+  "fields": {
+    "document_id": ["Invoice", "DocRef"],
+    "line_id": ["Entry"],
+    "date": ["Posted"],
+    "currency": ["CCY"],
+    "amount_minor": ["Value (minor)"]
+  }
+}
